@@ -10,4 +10,4 @@ I primarily work with the following technologies, but I am open and can readily 
 ---
 ![](https://komarev.com/ghpvc/?username=marufmax&color=ff69b4)
    
-[![Maruf's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=marufmax)](#)
+[![Maruf's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=marufmax&theme=github)](#)
